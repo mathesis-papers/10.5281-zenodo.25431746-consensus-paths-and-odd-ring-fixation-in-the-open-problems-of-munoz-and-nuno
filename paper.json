@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 74302,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "4da922cedb7171d0136902d8933af6c16d04f3e708429351d83827a0e1c1cab8",
+      "sha256": "4da922cedb7171d0136902d8933af6c16d04f3e708429351d83827a0e1c1cab8"
+    },
+    "source": {
+      "bytes": 9430,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "38b36c87354c03834d2445d3291d8077377e802beab46771912f59a86fe5da92",
+      "sha256": "38b36c87354c03834d2445d3291d8077377e802beab46771912f59a86fe5da92"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We solve open problems (i) and (ii) of Muñoz and Nuño (arXiv:2611.39857v1, §9, p. 12) by sweeping domain walls at p=1 and tracking an interval at r=1. For 0<r<1, every nonfrozen configuration at p=1 reaches consensus within 4L−11 positive steps on rings of length L≥3. Exactly four frozen states recur if 4 divides L, and otherwise the chain is irreducible. We determine when the relaxation time diverges as p approaches one. For odd L at r=1 and 0<p<1 we prove their fixation formula (11) and extend it to all intervals in stride-two order.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 74302,
+      "sha256": "4da922cedb7171d0136902d8933af6c16d04f3e708429351d83827a0e1c1cab8",
+      "url": "/api/v1/collected-papers/munoz-nuno-2026-p1-recurrence/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T22:33:12.036858664Z",
+    "record": "munoz-nuno-2026-p1-recurrence",
+    "repository_name": "10.5281-zenodo.25431746-consensus-paths-and-odd-ring-fixation-in-the-open-problems-of-munoz-and-nuno",
+    "source": {
+      "bytes": 9430,
+      "sha256": "38b36c87354c03834d2445d3291d8077377e802beab46771912f59a86fe5da92",
+      "url": "/api/v1/collected-papers/munoz-nuno-2026-p1-recurrence/files/source?version=2"
+    },
+    "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T22:33:12.036858664Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "munoz-nuno-2026-p1-recurrence"
+  }
+}

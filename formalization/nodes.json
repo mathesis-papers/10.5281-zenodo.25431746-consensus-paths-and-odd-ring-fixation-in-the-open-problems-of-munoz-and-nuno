@@ -1,0 +1,263 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:munoz-nuno-2026-p1-recurrence:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+      },
+      "lineage": "collected:munoz-nuno-2026-p1-recurrence:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "munoz-nuno-2026-p1-recurrence",
+      "scope": "in_scope",
+      "statement": "Every nonfrozen configuration reaches some consensus in at most $4L-11$\npositive steps and hence any specified configuration in at most $4L-10$.\nIf $4\\nmid L$, the whole space forms one communicating class.\nIf $4\\mid L$, the four rotations of $(0011)^{L/4}$ are absorbing, and all\nremaining states form a single transient communicating class.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+      "toolchain": null,
+      "version": 2,
+      "work": "munoz-nuno-2026-p1-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:munoz-nuno-2026-p1-recurrence:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+      },
+      "lineage": "collected:munoz-nuno-2026-p1-recurrence:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "munoz-nuno-2026-p1-recurrence",
+      "scope": "in_scope",
+      "statement": "On rings of length divisible by four, rule 150 with independent\nupdates of probability $0<\\alpha<1$ reaches a fixed point almost surely.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+      "toolchain": null,
+      "version": 2,
+      "work": "munoz-nuno-2026-p1-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:munoz-nuno-2026-p1-recurrence:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+      },
+      "lineage": "collected:munoz-nuno-2026-p1-recurrence:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "munoz-nuno-2026-p1-recurrence",
+      "scope": "in_scope",
+      "statement": "For $L=4k+1$, $k\\ge1$, some nonfrozen state needs at least $2k$ steps to\nreach either consensus, even allowing arbitrarily many simultaneous flips.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+      "toolchain": null,
+      "version": 2,
+      "work": "munoz-nuno-2026-p1-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:munoz-nuno-2026-p1-recurrence:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+      },
+      "lineage": "collected:munoz-nuno-2026-p1-recurrence:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "munoz-nuno-2026-p1-recurrence",
+      "scope": "in_scope",
+      "statement": "At $p=0$ the chain is irreducible if $4\\nmid L$. If $4\\mid L$ its only\nclosed classes are two deterministic two-cycles, each pairing a rotation\nof $(0011)^{L/4}$ with its complement.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+      "toolchain": null,
+      "version": 2,
+      "work": "munoz-nuno-2026-p1-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:munoz-nuno-2026-p1-recurrence:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+      },
+      "lineage": "collected:munoz-nuno-2026-p1-recurrence:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "munoz-nuno-2026-p1-recurrence",
+      "scope": "in_scope",
+      "statement": "As $p=1-\\varepsilon$ approaches one, $t_{\\rm rel}$ stays bounded if\n$4\\nmid L$. If $4\\mid L$, then\n$\\varepsilon t_{\\rm rel}\\to 1/\\gamma$ with $\\gamma>0$ given below.\nThe same conclusions hold at $p=\\varepsilon$ with $r$ replaced by $1-r$\nin the formula for $\\gamma$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+      "toolchain": null,
+      "version": 2,
+      "work": "munoz-nuno-2026-p1-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:munoz-nuno-2026-p1-recurrence:2:s6",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+      },
+      "lineage": "collected:munoz-nuno-2026-p1-recurrence:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "munoz-nuno-2026-p1-recurrence",
+      "scope": "in_scope",
+      "statement": "Suppose the ones occupy $k$ consecutive sites in the cyclic order\nobtained by adding two modulo $L$. The probability of absorption at\n$1^L$ is\n\\[\n h_k=\\frac{\\sum_{j=0}^{k-1}\\rho^{\\min(j,2m-j)}}\n              {\\sum_{j=0}^{2m}\\rho^{\\min(j,2m-j)}},\n \\qquad \\rho=(p/q)^2,\\qquad 0\\le k\\le L.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+      "toolchain": null,
+      "version": 2,
+      "work": "munoz-nuno-2026-p1-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:munoz-nuno-2026-p1-recurrence:2:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+      },
+      "lineage": "collected:munoz-nuno-2026-p1-recurrence:s7",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "munoz-nuno-2026-p1-recurrence",
+      "scope": "in_scope",
+      "statement": "For every odd $L\\ge3$, equation~(11) of \\cite[p.~11]{MN} holds:\n\\[\n h=h_1=\\frac{q^{L-1}}{2\\sum_{j=0}^{m}q^{2(m-j)}p^{2j}-p^{2m}}.\n\\]\nThe first-order rate near $r=1$ is $\\mu=2Lh$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño",
+      "toolchain": null,
+      "version": 2,
+      "work": "munoz-nuno-2026-p1-recurrence"
+    }
+  ]
+}

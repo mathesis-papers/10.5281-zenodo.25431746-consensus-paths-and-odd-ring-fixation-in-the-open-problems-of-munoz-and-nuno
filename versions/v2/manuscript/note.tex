@@ -1,0 +1,331 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Probabilistic cellular automata; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We solve open problems (i) and (ii) of Muñoz and Nuño
+(arXiv:2611.39857v1, \S9, p.~12) by sweeping domain walls at $p=1$
+and tracking an interval at $r=1$. For $0<r<1$, every nonfrozen
+configuration at $p=1$ reaches consensus within $4L-11$ positive steps
+on rings of length $L\ge3$. Exactly four frozen states recur if
+$4\mid L$, and otherwise the chain is irreducible. We determine when
+the relaxation time diverges as $p$ approaches one. For odd $L$ at
+$r=1$ and $0<p<1$ we prove their fixation formula (11) and extend
+it to all intervals in stride-two order.
+\end{abstract}
+
+\section{The return path}
+
+Muñoz and Nuño list ``a proof of the recurrence structure on the edge
+$p=1$ for every $L$'' among their open problems \cite[\S9(ii), p.~12]{MN}.
+They identified the absorbing states and showed that either consensus
+can reach every configuration in one step \cite[Proposition~9, pp.~8--9]{MN}.
+Their backward search from the union of consensus and frozen states
+establishes the recurrence pattern through $L=22$
+\cite[Appendix~A.2, p.~13]{MN}. We construct a return path to consensus
+from every nonfrozen state using at most two flips per step. Its length
+measures reachability. A particular path may have very small probability.
+
+Write $x_i\in\{0,1\}$ for the state at site $i\in\mathbb Z/L\mathbb Z$.
+In the synchronous rule \cite[eqs.~(1)--(2), p.~2]{MN}, sites update
+independently given $x$. A site with equal neighbours copies their common
+bit with probability $r$ and takes its complement otherwise. At a tie
+(unequal neighbours) the site keeps its bit with probability $p$ and flips
+otherwise. Always $L\ge3$. In Sections 1 and 2 assume $0<r<1$.
+
+Set $p=1$. Call a site \emph{free} if its neighbours agree, and a configuration
+\emph{frozen} if no site is free. A positive step flips any chosen subset
+of the free sites and leaves all other bits unchanged. In particular, a
+constant configuration (consensus) has all sites free.
+
+This is also the transition graph of rule 105 with independent
+updates of probability $0<\alpha<1$. Its local output
+$1\oplus x_{i-1}\oplus x_i\oplus x_{i+1}$ flips precisely the free
+sites. Here $\oplus$ denotes addition modulo two. For single-site
+updates Fatès, Sethi and Das \cite[Proposition~6, pp.~11--12]{FSD}
+give a path to a constant on odd rings. On even rings their dynamics
+can have many classes. Gautam \cite[Table~5.2, p.~63]{G} reports
+finite observations with independent updates. The simultaneous move
+below gives one construction for all lengths.
+
+\begin{theorem}\label{thm:main}
+Every nonfrozen configuration reaches some consensus in at most $4L-11$
+positive steps and hence any specified configuration in at most $4L-10$.
+If $4\nmid L$, the whole space forms one communicating class.
+If $4\mid L$, the four rotations of $(0011)^{L/4}$ are absorbing, and all
+remaining states form a single transient communicating class.
+\end{theorem}
+
+\begin{proof}
+Let $w_i=x_i\oplus x_{i+1}$.
+The cyclic word $w$ has an even number of ones, since every site occurs
+twice in the sum modulo two. Site $i$ is free precisely when
+$w_{i-1}=w_i$. Flipping it toggles those two entries. Thus we may replace
+$00$ by $11$ or conversely anywhere in $w$.
+On three successive entries $111$ we can also make the move
+\[
+                      111 \longrightarrow 010 .
+\]
+Indeed, the two sites between successive walls are both free before the
+update. Flipping them together toggles the middle entry twice and each
+outer entry once.
+
+Cut the cyclic word so that it starts with an equal pair, possible because
+$x$ is nonfrozen. Change that pair to $00$ if necessary, at cost at most
+one step. The first three entries now have the form $00b$.
+We extend a prefix $0^{m-1}b$, where $3\le m<L$, by reading the next
+bit $c$. If $b=0$ the longer prefix already has the required form.
+If $b=c=1$, erase the final pair by $11\to00$.
+For $b=1$ and $c=0$, act on the last four entries of the enlarged prefix:
+\[
+             0010\ \longrightarrow\ 1110\ \longrightarrow\ 0100\
+                   \longrightarrow\ 0111\ \longrightarrow\ 0001 .
+\]
+The first and third steps create a pair, the second uses the simultaneous
+flip, and the last erases the middle pair. Earlier zeros and unread entries
+stay fixed. After $L-3$ extensions the last bit must also be zero by parity.
+The cost is at most $1+4(L-3)$, including $L=3$ when there is no extension.
+Zero walls mean consensus, from which one further step suffices.
+
+Finally, a frozen state satisfies $x_{i+2}=1-x_i$ for every $i$.
+Each choice of $x_0,x_1$ gives a word of least period four, yielding exactly
+the stated rotations when $4\mid L$ and no solution otherwise.
+A frozen state can only stay put. All other states communicate by the
+construction, and their class has an exit to each frozen state when these
+exist. This gives the classification by closed classes of a finite chain \cite[\S2.4.2, pp.~14--15]{SW}.
+\end{proof}
+
+\begin{corollary}
+On rings of length divisible by four, rule 150 with independent
+updates of probability $0<\alpha<1$ reaches a fixed point almost surely.
+\end{corollary}
+\begin{proof}
+This is the fixation assertion discussed under ``Conjectures'' in
+\cite[\S6, p.~466]{FRST}. Add a frozen word modulo two to every row.
+Its neighbouring bits at each site differ, so this change of variables
+turns the flip condition into unequal neighbours, precisely the rule
+150 update $x_{i-1}\oplus x_i\oplus x_{i+1}$. The four absorbing
+words become the two constants and the two alternating words.
+Theorem~\ref{thm:main} leaves no other recurrent state.
+\end{proof}
+
+\section{Propagation and the opposite edge}
+
+\begin{proposition}
+For $L=4k+1$, $k\ge1$, some nonfrozen state needs at least $2k$ steps to
+reach either consensus, even allowing arbitrarily many simultaneous flips.
+\end{proposition}
+\begin{proof}
+Take $w_i=i\bmod 2$ for $0\le i\le4k$. Its $2k$ ones allow a cyclic
+configuration, obtained by choosing $x_0$ and solving successively for
+$x_{i+1}$. Initially only site $0$ is free. After $t$ steps every free site
+lies within graph distance $t$ of $0$, by induction: outside distance
+$t+1$ neither neighbour can change at the next step.
+Thus a site at distance $d$ cannot flip before step $d+1$.
+The endpoints of wall $w_{2k-1}=1$ have distances $2k-1$ and $2k$.
+They must agree at consensus, proving the bound.
+\end{proof}
+
+\begin{corollary}
+At $p=0$ the chain is irreducible if $4\nmid L$. If $4\mid L$ its only
+closed classes are two deterministic two-cycles, each pairing a rotation
+of $(0011)^{L/4}$ with its complement.
+\end{corollary}
+\begin{proof}
+By complementation duality \cite[Proposition~2, eq.~(4), p.~3]{MN},
+complementing the configurations at odd times maps paths at $(1,1-r)$
+to paths at $(0,r)$. Indeed, complementing the output reverses both
+probabilities, and complementing both input and output preserves them.
+Consensus is invariant as a set under complementation, so the same paths
+lead to consensus from every state with a free site. Either consensus again
+reaches every state in one step. The four all-tie states, when present,
+flip every bit deterministically.
+\end{proof}
+
+\section{Relaxation near the tie edges}
+
+The observation following Proposition~9 in \cite[p.~9, Fig.~2(c) on p.~11]{MN}
+concerns the spectral relaxation time. Write $A(p,r)$ for the transition
+matrix, and $t_{\rm rel}$ for the reciprocal of one minus the second largest
+eigenvalue modulus, counting multiplicity. We keep $L$ and $0<r<1$ fixed.
+
+\begin{corollary}\label{rate}
+As $p=1-\varepsilon$ approaches one, $t_{\rm rel}$ stays bounded if
+$4\nmid L$. If $4\mid L$, then
+$\varepsilon t_{\rm rel}\to 1/\gamma$ with $\gamma>0$ given below.
+The same conclusions hold at $p=\varepsilon$ with $r$ replaced by $1-r$
+in the formula for $\gamma$.
+\end{corollary}
+\begin{proof}
+At $p=1$ every state has a self-loop. In the irreducible case the
+eigenvalue one is therefore simple and the rest of the spectrum lies
+strictly inside the unit circle. Continuity gives the first assertion.
+
+Suppose $4\mid L$. Label the frozen rotations $f_j$ in cyclic order,
+$j\in\mathbb Z/4\mathbb Z$. Let $H_j(y)$ be the probability of eventual
+absorption at $f_j$ from $y$ at $p=1$. For $j\ne i$ set
+\[
+ Q_{ij}=\sum_{s=0}^{L-1} H_j(f_i\oplus e_s),\qquad
+ Q_{ii}=-\sum_{j\ne i} Q_{ij},
+\]
+where $e_s$ is the unit word at $s$. A single flip frees both neighbours.
+By Theorem~\ref{thm:main} the resulting state can visit consensus
+and then any $f_j$. Thus every off-diagonal entry is positive.
+Rotation and reflection make $Q$ circulant with first row
+$(-2a-b,a,b,a)$. Its eigenvalues are $0,-4a,-2(a+b),-2(a+b)$,
+as seen on the constant, alternating and two opposite-pair difference
+vectors. Put $\gamma=\min\{4a,2(a+b)\}$.
+
+Here is the perturbation argument, in the spirit of
+\cite[Proposition~10, p.~9]{MN}. The four $H_j$ together with the
+indicators of individual transient states form a basis of functions,
+since $H_j(f_i)=\delta_{ij}$. At $\varepsilon=0$ the matrix in this
+basis is $\operatorname{diag}(I_4,T)$, by harmonicity and absorption.
+The transient block $T$ has spectral radius less than one since its
+powers tend to zero. In a frozen row the probability of no flip is
+$1-L\varepsilon+O(\varepsilon^2)$ and each single flip has probability
+$\varepsilon+O(\varepsilon^2)$. Thus the upper left block becomes
+$I_4+\varepsilon Q+O(\varepsilon^2)$, and both off-diagonal blocks
+are $O(\varepsilon)$ by polynomial dependence.
+Translations act on the first four coordinates by cyclic permutation.
+In each of the four complex Fourier modes of translation on these
+coordinates, the unperturbed eigenvalue one is simple within the
+corresponding translation eigenspace of the full matrix. Indeed, $T$
+contributes none. For the nearby eigenvalue the transient coordinates
+of an eigenvector are $O(\varepsilon)$ times the size of its first
+block, by inversion of the shifted transient block. The first block
+then gives $1+\varepsilon\nu+O(\varepsilon^2)$ for the eigenvalue,
+where $\nu$ is the corresponding eigenvalue of $Q$. All other
+eigenvalues stay away from the unit circle. This gives the limit.
+Finally, global complementation commutes with $A$ and multiplying by
+it changes only the signs on the odd subspace, so duality preserves
+the eigenvalue moduli.
+\end{proof}
+
+
+\section{Fixation on an odd ring}
+
+Now take $r=1$, $0<p<1$, $q=1-p$ and $L=2m+1\ge3$.
+Muñoz and Nuño computed the probability $h$ that a single one takes
+over a ring of zeros. They gave an exact formula for small odd rings
+and left its general proof open \cite[Remark~3, pp.~10--11,
+Appendix~A.3, p.~14]{MN}. Their even-ring proof (Theorem~11, p.~10) uses an interval
+on one of two sublattices. On an odd ring the two sublattices join,
+but the interval still evolves by its width alone.
+
+\begin{theorem}\label{odd}
+Suppose the ones occupy $k$ consecutive sites in the cyclic order
+obtained by adding two modulo $L$. The probability of absorption at
+$1^L$ is
+\[
+ h_k=\frac{\sum_{j=0}^{k-1}\rho^{\min(j,2m-j)}}
+              {\sum_{j=0}^{2m}\rho^{\min(j,2m-j)}},
+ \qquad \rho=(p/q)^2,\qquad 0\le k\le L.
+\]
+\end{theorem}
+\begin{proof}
+Write $z_j=x_{2j}$ for the old row and $z'_j=y_{2j+1}$ for the
+new row. Both list every site once. The parents of $z'_j$ are
+$z_j,z_{j+1}$, and its old bit is $z_{j+m+1}$ since
+$2(m+1)\equiv1\pmod L$. At the next step we can shift the origin
+again.
+
+For $1\le k<L$ rotate the old interval to $0,\ldots,k-1$.
+The new ones forced by agreement occupy $0,\ldots,k-2$.
+Only $-1$ and $k-1$ are undecided. Their old bits are
+$z_m$ and $z_{k+m}$, with indices taken modulo $L$.
+Both are zero for $k\le m$ and both are one for $k\ge m+1$.
+Thus each boundary independently becomes one with probability
+$u_k=q$ below half width and $u_k=p$ above it.
+Any choice leaves an interval, including when the forced interior
+is empty or when the two boundary sites fill the last gap.
+
+The width increases by one with probability $u_k^2$, decreases by
+one with probability $(1-u_k)^2$, and otherwise stays put.
+Repeated decreases have positive probability from each interior
+width, so absorption at an endpoint occurs almost surely by finiteness.
+Writing $d_k=h_k-h_{k-1}$, first-step conditioning gives
+\[
+ d_{k+1}=\left(\frac{1-u_k}{u_k}\right)^2 d_k .
+\]
+The ratio is $\rho$ for the first $m$ steps and $1/\rho$ for the
+last $m$. Summing the differences from $h_0=0$ to $h_L=1$ gives
+the stated formula, also when $p=q$.
+\end{proof}
+
+\begin{corollary}
+For every odd $L\ge3$, equation~(11) of \cite[p.~11]{MN} holds:
+\[
+ h=h_1=\frac{q^{L-1}}{2\sum_{j=0}^{m}q^{2(m-j)}p^{2j}-p^{2m}}.
+\]
+The first-order rate near $r=1$ is $\mu=2Lh$.
+\end{corollary}
+\begin{proof}
+In the denominator of $h_1$ only the central term $\rho^m$ occurs once.
+Multiply by $q^{2m}$ above and below. For the rate, the two consensus
+states are the only traps by \cite[Proposition~7, p.~8]{MN}.
+Each of the $L$ single defects reaches the opposite trap with probability
+$h$ by symmetry. The two-state reduction of \cite[Proposition~10,
+p.~9 and \S7.2, p.~10]{MN} therefore has off-diagonal rates $Lh$
+and nonzero eigenvalue $-2Lh$.
+\end{proof}
+
+
+\paragraph{Verification.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean}{\texttt{MunozNuno.all\_ring\_classification}}
+proves, for $L=n+1\ge3$, $p=1$ and $0<r<1$, the positive-step
+criterion, reachability of either
+consensus exactly from nonfrozen states, the one-step exits from consensus
+and the absorbing and closed class classifications. The length bounds, the transient class description and
+the subsequent results have written proofs. The accompanying
+\texttt{check.py} checks both tie edges through $L=14$ and the odd
+interval equations through $L=31$ at $p=1/5,1/2,7/10$.
+
+\begin{thebibliography}{9}
+\bibitem{MN} F.~J. Muñoz and J.~C. Nuño,
+\emph{Exact structure and metastability in a probabilistic cellular
+automaton between Wolfram rules 23, 77, 178 and 232},
+\href{https://arxiv.org/pdf/2611.39857v1}{arXiv:2611.39857v1} (2026).
+\bibitem{FSD} N. Fatès, B. Sethi and S. Das,
+\emph{On the Reversibility of ECAs with Fully Asynchronous Updating:
+The Recurrence Point of View},
+\href{https://inria.hal.science/hal-01571847v1/file/FatesDasSethi-recurrentECA-hal-v1-2017.pdf}{HAL-01571847v1} (2017),
+\href{https://doi.org/10.1007/978-3-319-73216-9_15}{Reversibility and Universality} (2018), 313--332.
+\bibitem{G} V. K. Gautam, \emph{Asynchronism in Cellular Automata},
+\href{https://arxiv.org/pdf/2501.02578v1}{arXiv:2501.02578v1} (2025).
+\bibitem{SW} E. Seabrook and L. Wiskott, \emph{A Tutorial on the
+Spectral Theory of Markov Chains},
+\href{https://arxiv.org/pdf/2207.02296v2}{arXiv:2207.02296v2} (2022).
+\bibitem{FRST} N. Fatès, D. Regnault, N. Schabanel and É. Thierry,
+\emph{Asynchronous Behavior of Double-Quiescent Elementary Cellular Automata},
+\href{https://doi.org/10.1007/11682462_43}{LATIN 2006}, 455--466.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
