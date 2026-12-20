@@ -5,13 +5,15 @@
 We solve open problems (i) and (ii) of Muñoz and Nuño (arXiv:2611.39857v1, §9, p. 12) by sweeping domain walls at p=1 and tracking an interval at r=1. For 0<r<1, every nonfrozen configuration at p=1 reaches consensus within 4L−11 positive steps on rings of length L≥3. Exactly four frozen states recur if 4 divides L, and otherwise the chain is irreducible. We determine when the relaxation time diverges as p approaches one. For odd L at r=1 and 0<p<1 we prove their fixation formula (11) and extend it to all intervals in stride-two order.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25431747](https://doi.org/10.5281/zenodo.25431747)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25431746](https://doi.org/10.5281/zenodo.25431746)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [munoz-nuno-2026-p1-recurrence](https://mathesis-omega-research.apps.chrono-ai.fun/papers/munoz-nuno-2026-p1-recurrence?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/munoz-nuno-2026-p1-recurrence?version=2
+Haobo Ma, Wenlin Zhang (2026). Consensus paths and odd-ring fixation in the open problems of Muñoz and Nuño. Mathesis, version 2. https://doi.org/10.5281/zenodo.25431747
 
 ## Statement progress
 
